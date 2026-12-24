@@ -9,5 +9,8 @@ class TaskflowApiApplicationTests {
     @Test
     void contextLoads() {
     }
-
+    @Test
+    void calculTest() {
+        org.junit.jupiter.api.Assertions.assertEquals(2, 1 + 1);
+    }
 }
